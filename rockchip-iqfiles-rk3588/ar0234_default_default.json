@@ -155,10 +155,10 @@
 								},
 								"AecSpeed":	{
 									"SmoothEn":	1,
-									"DampOver":	0.6,
-									"DampUnder":	0.7,
-									"DampDark2Bright":	0.5,
-									"DampBright2Dark":	0.6,
+									"DampOver":	0.68,
+									"DampUnder":	0.97,
+									"DampDark2Bright":	0.65,
+									"DampBright2Dark":	0.97,
 									"DyDamp":	{
 										"DyDampEn":	1,
 										"SlowOPType":	"RK_AIQ_OP_MODE_AUTO",
@@ -168,8 +168,8 @@
 								},
 								"AecDelay":	{
 									"DelayType":	"DELAY_TYPE_FRAME",
-									"BlackDelay":	0,
-									"WhiteDelay":	0
+									"BlackDelay":	15,
+									"WhiteDelay":	2
 								},
 								"AecFrameRateMode":	{
 									"isFpsFix":	1,
@@ -221,9 +221,9 @@
 									"InitHDCIrisTargetValue":	1023
 								},
 								"Route":	{
-									"TimeDot":	[0, 0.005, 0.01, 0.015, 0.02, 0.02],
+									"TimeDot":	[0, 0.0018, 0.0032, 0.0048, 0.0065, 0.0082756],
 									"TimeDot_len":	6,
-									"GainDot":	[1, 1, 1.5, 2.5, 5, 8],
+									"GainDot":	[1.68421, 2.25, 2.9, 3.4, 3.7, 3.7],
 									"GainDot_len":	6,
 									"IspDGainDot":	[1, 1, 1, 1, 1, 1],
 									"IspDGainDot_len":	6,
@@ -233,7 +233,7 @@
 								"DySetpoint":	{
 									"ExpLevel":	[0, 0.096, 0.192, 0.576, 0.96, 1.344],
 									"ExpLevel_len":	6,
-									"DySetpoint":	[30, 30, 28, 26, 24, 22],
+									"DySetpoint":	[35, 34, 31, 27, 24, 22],
 									"DySetpoint_len":	6
 								},
 								"BackLightCtrl":	{
@@ -933,8 +933,8 @@
 									"sensorWbGain":	[1, 1, 1, 1]
 								},
 								"wbGainOffset":	{
-									"enable":	0,
-									"offset":	[0, 0, 0, 0]
+									"enable":	1,
+									"offset":	[-0.105, 0, 0, -0.045]
 								}
 							}
 						},
@@ -1337,7 +1337,7 @@
 							"GammaTuningPara":	{
 								"Gamma_en":	1,
 								"Gamma_out_offset":	0,
-								"Gamma_curve":	[0, 93, 128, 154, 175, 194, 211, 226, 240, 266, 289, 310, 329, 365, 396, 425, 451, 499, 543, 582, 618, 684, 744, 798, 848, 938, 1019, 1093, 1161, 1285, 1396, 1498, 1592, 1761, 1914, 2052, 2181, 2414, 2622, 2813, 2989, 3153, 3308, 3454, 3593, 3727, 3854, 3977, 4095]
+								"Gamma_curve":	[0, 46, 64, 77, 88, 97, 107, 116, 124, 139, 153, 165, 176, 197, 217, 238, 258, 294, 327, 356, 383, 452, 524, 590, 650, 759, 857, 965, 1067, 1253, 1420, 1567, 1698, 1934, 2147, 2340, 2453, 2653, 2832, 2960, 3076, 3184, 3307, 3423, 3533, 3663, 3790, 3934, 4095]
 							}
 						},
 						"adehaze_calib_v11":	{
@@ -1608,9 +1608,9 @@
 						"cproc":	{
 							"param":	{
 								"enable":	1,
-								"brightness":	145,
-								"contrast":	128,
-								"saturation":	250,
+								"brightness":	128,
+								"contrast":	136,
+								"saturation":	178,
 								"hue":	128
 							}
 						},
@@ -2620,7 +2620,7 @@
 											"filter_strength":	0.9,
 												"edgesofts":	1,
 												"ratio":	0.01,
-												"weight":	0.49,
+												"weight":	0.72,
 												"pix_diff":	16383,
 												"diff_thld":	1024,
 												"hdr_dgain_scale_s":	0,
@@ -2631,7 +2631,7 @@
 											"filter_strength":	1,
 												"edgesofts":	1,
 												"ratio":	0.01,
-												"weight":	0.5,
+												"weight":	0.72,
 												"pix_diff":	16383,
 												"diff_thld":	1024,
 												"hdr_dgain_scale_s":	0,
@@ -2642,7 +2642,7 @@
 											"filter_strength":	1.1,
 												"edgesofts":	2,
 												"ratio":	0.01,
-												"weight":	0.5,
+												"weight":	0.72,
 												"pix_diff":	16383,
 												"diff_thld":	1024,
 												"hdr_dgain_scale_s":	0,
@@ -2653,7 +2653,7 @@
 											"filter_strength":	1.3,
 												"edgesofts":	1,
 												"ratio":	0.01,
-												"weight":	0.7,
+												"weight":	0.72,
 												"pix_diff":	16383,
 												"diff_thld":	1024,
 												"hdr_dgain_scale_s":	0,
@@ -3110,7 +3110,7 @@
 								"Setting_len":	2
 							},
 							"TuningPara":	{
-								"enable":	1,
+								"enable":	0,
 								"Setting":	[{
 										"SNR_Mode":	"LSNR",
 										"Sensor_Mode":	"lcg",
@@ -3822,7 +3822,7 @@
 												"low_lbf_weight_thresh":	0.25,
 												"low_center_weight":	0.3,
 												"low_dist_adj":	8,
-												"low_weight":	0.5,
+												"low_weight":	0.56,
 												"low_filt1_strength":	0.7,
 												"low_filt2_strength":	0.85,
 												"low_bi_weight":	0.3,
@@ -3830,7 +3830,7 @@
 												"base_filter_weight2":	0.46,
 												"base_filter_weight3":	0.26,
 												"high_thred_adj":	1,
-												"high_weight":	0.78,
+												"high_weight":	0.84,
 												"hi_min_adj":	0.9,
 												"hi_edge_thed":	100,
 												"high_direction_weight":	[1, 1, 1, 1, 0.5, 0.5, 0.5, 0.5],
@@ -3860,7 +3860,7 @@
 												"low_lbf_weight_thresh":	0.25,
 												"low_center_weight":	0.3,
 												"low_dist_adj":	8,
-												"low_weight":	0.5,
+												"low_weight":	0.56,
 												"low_filt1_strength":	0.7,
 												"low_filt2_strength":	0.85,
 												"low_bi_weight":	0.3,
@@ -3868,7 +3868,7 @@
 												"base_filter_weight2":	0.46,
 												"base_filter_weight3":	0.26,
 												"high_thred_adj":	1,
-												"high_weight":	0.78,
+												"high_weight":	0.84,
 												"hi_min_adj":	0.9,
 												"hi_edge_thed":	100,
 												"high_direction_weight":	[1, 1, 1, 1, 0.5, 0.5, 0.5, 0.5],
@@ -3898,7 +3898,7 @@
 												"low_lbf_weight_thresh":	0.25,
 												"low_center_weight":	0.3,
 												"low_dist_adj":	8,
-												"low_weight":	0.5,
+												"low_weight":	0.56,
 												"low_filt1_strength":	0.7,
 												"low_filt2_strength":	0.85,
 												"low_bi_weight":	0.3,
@@ -3906,7 +3906,7 @@
 												"base_filter_weight2":	0.46,
 												"base_filter_weight3":	0.26,
 												"high_thred_adj":	1,
-												"high_weight":	0.78,
+												"high_weight":	0.84,
 												"hi_min_adj":	0.9,
 												"hi_edge_thed":	100,
 												"high_direction_weight":	[1, 1, 1, 1, 0.5, 0.5, 0.5, 0.5],
@@ -3936,7 +3936,7 @@
 												"low_lbf_weight_thresh":	0.25,
 												"low_center_weight":	0.3,
 												"low_dist_adj":	8,
-												"low_weight":	0.5,
+												"low_weight":	0.56,
 												"low_filt1_strength":	0.7,
 												"low_filt2_strength":	0.85,
 												"low_bi_weight":	0.3,
@@ -3944,7 +3944,7 @@
 												"base_filter_weight2":	0.46,
 												"base_filter_weight3":	0.26,
 												"high_thred_adj":	1,
-												"high_weight":	0.78,
+												"high_weight":	0.84,
 												"hi_min_adj":	0.9,
 												"hi_edge_thed":	100,
 												"high_direction_weight":	[1, 1, 1, 1, 0.5, 0.5, 0.5, 0.5],
@@ -4321,7 +4321,7 @@
 												"low_lbf_weight_thresh":	0.25,
 												"low_center_weight":	0.3,
 												"low_dist_adj":	8,
-												"low_weight":	0.5,
+												"low_weight":	0.56,
 												"low_filt1_strength":	0.7,
 												"low_filt2_strength":	0.85,
 												"low_bi_weight":	0.3,
@@ -4329,7 +4329,7 @@
 												"base_filter_weight2":	0.46,
 												"base_filter_weight3":	0.26,
 												"high_thred_adj":	1,
-												"high_weight":	0.78,
+												"high_weight":	0.84,
 												"hi_min_adj":	0.9,
 												"hi_edge_thed":	100,
 												"high_direction_weight":	[1, 1, 1, 1, 0.5, 0.5, 0.5, 0.5],
@@ -4359,7 +4359,7 @@
 												"low_lbf_weight_thresh":	0.25,
 												"low_center_weight":	0.3,
 												"low_dist_adj":	8,
-												"low_weight":	0.5,
+												"low_weight":	0.56,
 												"low_filt1_strength":	0.7,
 												"low_filt2_strength":	0.85,
 												"low_bi_weight":	0.3,
@@ -4367,7 +4367,7 @@
 												"base_filter_weight2":	0.46,
 												"base_filter_weight3":	0.26,
 												"high_thred_adj":	1,
-												"high_weight":	0.78,
+												"high_weight":	0.84,
 												"hi_min_adj":	0.9,
 												"hi_edge_thed":	100,
 												"high_direction_weight":	[1, 1, 1, 1, 0.5, 0.5, 0.5, 0.5],
@@ -4397,7 +4397,7 @@
 												"low_lbf_weight_thresh":	0.25,
 												"low_center_weight":	0.3,
 												"low_dist_adj":	8,
-												"low_weight":	0.5,
+												"low_weight":	0.56,
 												"low_filt1_strength":	0.7,
 												"low_filt2_strength":	0.85,
 												"low_bi_weight":	0.3,
@@ -4405,7 +4405,7 @@
 												"base_filter_weight2":	0.46,
 												"base_filter_weight3":	0.26,
 												"high_thred_adj":	1,
-												"high_weight":	0.78,
+												"high_weight":	0.84,
 												"hi_min_adj":	0.9,
 												"hi_edge_thed":	100,
 												"high_direction_weight":	[1, 1, 1, 1, 0.5, 0.5, 0.5, 0.5],
@@ -4435,7 +4435,7 @@
 												"low_lbf_weight_thresh":	0.25,
 												"low_center_weight":	0.3,
 												"low_dist_adj":	8,
-												"low_weight":	0.5,
+												"low_weight":	0.56,
 												"low_filt1_strength":	0.7,
 												"low_filt2_strength":	0.85,
 												"low_bi_weight":	0.3,
@@ -4443,7 +4443,7 @@
 												"base_filter_weight2":	0.46,
 												"base_filter_weight3":	0.26,
 												"high_thred_adj":	1,
-												"high_weight":	0.78,
+												"high_weight":	0.84,
 												"hi_min_adj":	0.9,
 												"hi_edge_thed":	100,
 												"high_direction_weight":	[1, 1, 1, 1, 0.5, 0.5, 0.5, 0.5],
@@ -4817,14 +4817,14 @@
 												"color_sat_adj":	40,
 												"color_sat_adj_alpha":	0.8,
 											"hf_spikes_reducion_strength":	0.65,
-											"hf_denoise_strength":	12,
+											"hf_denoise_strength":	16,
 												"hf_color_sat":	1.5,
 												"hf_denoise_alpha":	0,
 												"hf_bf_wgt_clip":	0,
 												"thumb_spikes_reducion_strength":	0.5,
-												"thumb_denoise_strength":	8,
+												"thumb_denoise_strength":	14,
 												"thumb_color_sat":	4,
-												"lf_denoise_strength":	8,
+												"lf_denoise_strength":	15,
 												"lf_color_sat":	4,
 												"lf_denoise_alpha":	0.8
 											}, {
@@ -4838,14 +4838,14 @@
 												"color_sat_adj":	40,
 												"color_sat_adj_alpha":	0.8,
 											"hf_spikes_reducion_strength":	0.65,
-											"hf_denoise_strength":	14,
+											"hf_denoise_strength":	16,
 												"hf_color_sat":	1.5,
 												"hf_denoise_alpha":	0,
 												"hf_bf_wgt_clip":	0,
 												"thumb_spikes_reducion_strength":	0.5,
-												"thumb_denoise_strength":	8,
+												"thumb_denoise_strength":	14,
 												"thumb_color_sat":	4,
-												"lf_denoise_strength":	8,
+												"lf_denoise_strength":	15,
 												"lf_color_sat":	4,
 												"lf_denoise_alpha":	0.8
 											}, {
@@ -4864,9 +4864,9 @@
 												"hf_denoise_alpha":	0,
 												"hf_bf_wgt_clip":	0,
 												"thumb_spikes_reducion_strength":	0.5,
-												"thumb_denoise_strength":	8,
+												"thumb_denoise_strength":	14,
 												"thumb_color_sat":	4,
-												"lf_denoise_strength":	8,
+												"lf_denoise_strength":	15,
 												"lf_color_sat":	4,
 												"lf_denoise_alpha":	0.8
 											}, {
@@ -4885,9 +4885,9 @@
 												"hf_denoise_alpha":	0,
 												"hf_bf_wgt_clip":	0,
 												"thumb_spikes_reducion_strength":	0.5,
-												"thumb_denoise_strength":	12,
+												"thumb_denoise_strength":	14,
 												"thumb_color_sat":	4,
-												"lf_denoise_strength":	12,
+												"lf_denoise_strength":	15,
 												"lf_color_sat":	4,
 												"lf_denoise_alpha":	0.8
 											}, {
@@ -5095,14 +5095,14 @@
 												"color_sat_adj":	40,
 												"color_sat_adj_alpha":	0.8,
 											"hf_spikes_reducion_strength":	0.65,
-											"hf_denoise_strength":	12,
+											"hf_denoise_strength":	16,
 												"hf_color_sat":	1.5,
 												"hf_denoise_alpha":	0,
 												"hf_bf_wgt_clip":	0,
 												"thumb_spikes_reducion_strength":	0.5,
-												"thumb_denoise_strength":	8,
+												"thumb_denoise_strength":	14,
 												"thumb_color_sat":	4,
-												"lf_denoise_strength":	8,
+												"lf_denoise_strength":	15,
 												"lf_color_sat":	4,
 												"lf_denoise_alpha":	0.8
 											}, {
@@ -5116,14 +5116,14 @@
 												"color_sat_adj":	40,
 												"color_sat_adj_alpha":	0.8,
 											"hf_spikes_reducion_strength":	0.65,
-											"hf_denoise_strength":	14,
+											"hf_denoise_strength":	16,
 												"hf_color_sat":	1.5,
 												"hf_denoise_alpha":	0,
 												"hf_bf_wgt_clip":	0,
 												"thumb_spikes_reducion_strength":	0.5,
-												"thumb_denoise_strength":	8,
+												"thumb_denoise_strength":	14,
 												"thumb_color_sat":	4,
-												"lf_denoise_strength":	8,
+												"lf_denoise_strength":	15,
 												"lf_color_sat":	4,
 												"lf_denoise_alpha":	0.8
 											}, {
@@ -5142,9 +5142,9 @@
 												"hf_denoise_alpha":	0,
 												"hf_bf_wgt_clip":	0,
 												"thumb_spikes_reducion_strength":	0.5,
-												"thumb_denoise_strength":	8,
+												"thumb_denoise_strength":	14,
 												"thumb_color_sat":	4,
-												"lf_denoise_strength":	8,
+												"lf_denoise_strength":	15,
 												"lf_color_sat":	4,
 												"lf_denoise_alpha":	0.8
 											}, {
@@ -5163,9 +5163,9 @@
 												"hf_denoise_alpha":	0,
 												"hf_bf_wgt_clip":	0,
 												"thumb_spikes_reducion_strength":	0.5,
-												"thumb_denoise_strength":	12,
+												"thumb_denoise_strength":	14,
 												"thumb_color_sat":	4,
-												"lf_denoise_strength":	12,
+												"lf_denoise_strength":	15,
 												"lf_color_sat":	4,
 												"lf_denoise_alpha":	0.8
 											}, {
