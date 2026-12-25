@@ -1,3 +1,14 @@
+rockchip-iqfiles (0.2.8) noble; urgency=medium
+
+  [ Peng Liu ]
+  * feat: rk3588: align IMX577 LSC tables with sensor modes
+  * perf: rk3588: tune IMX577 exposure and noise reduction
+  * fix: rk3588: prevent AR0234 exposure jumps
+  * perf: rk3588: tune AR0234 color and reduce motion blur
+  * fix: rk356x: prevent AR0234 exposure jumps
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Fri, 25 Dec 2026 09:29:14 +0000
+
 rockchip-iqfiles (0.2.7) noble; urgency=medium
 
   [ liangyuanjin ]
