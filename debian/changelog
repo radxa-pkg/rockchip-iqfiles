@@ -1,3 +1,10 @@
+rockchip-iqfiles (0.2.9) noble; urgency=medium
+
+  [ Xinming Chen ]
+  * feat: rk3572: package the AR0234 IQ profile
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Tue, 29 Dec 2026 10:25:07 +0000
+
 rockchip-iqfiles (0.2.8) noble; urgency=medium
 
   [ Peng Liu ]
